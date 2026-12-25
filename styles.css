@@ -534,3 +534,31 @@ body{background:var(--bg);color:var(--ink)}
 @keyframes more-rise{from{transform:translateY(24px);opacity:.7}to{transform:translateY(0);opacity:1}}
 @media(max-width:760px){.insight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.insight-stat{padding:13px}.insight-trend{gap:5px;height:155px}.insight-month-bars{height:115px}.mobilebar{justify-content:space-around;overflow:visible;padding-left:3px;padding-right:3px}.mobilebar button{flex:1 1 20%;min-width:0;max-width:20%;font-size:10px}.mobilebar button small{font-size:9px;white-space:nowrap}.more-sheet{padding-left:16px;padding-right:16px}}
 @media(prefers-reduced-motion:reduce){.more-sheet{animation:none}}
+
+
+/* Keep the month selector and primary action on one line on mobile. */
+@media (max-width: 420px) {
+  .topactions {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+  }
+  .topactions .monthpick {
+    flex: 1 1 0;
+    width: 0;
+    min-width: 0;
+    max-width: none;
+  }
+  .topactions .btn {
+    flex: 0 0 auto;
+    width: auto;
+    min-width: max-content;
+    white-space: nowrap;
+    overflow-wrap: normal;
+    word-break: keep-all;
+    padding: 10px 12px;
+  }
+}
