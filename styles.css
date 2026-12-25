@@ -562,3 +562,36 @@ body{background:var(--bg);color:var(--ink)}
     padding: 10px 12px;
   }
 }
+
+
+/* Final mobile header fix: never wrap the primary action label. */
+@media (max-width: 760px) {
+  .topactions {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  .topactions > .monthpick {
+    flex: 1 1 0 !important;
+    width: 0 !important;
+    min-width: 0 !important;
+    max-width: none !important;
+  }
+  .topactions > button.btn {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    width: max-content !important;
+    min-width: max-content !important;
+    max-width: none !important;
+    align-items: center !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
+    word-break: keep-all !important;
+    overflow-wrap: normal !important;
+    line-height: 1.2 !important;
+    padding: 10px 12px !important;
+  }
+}
