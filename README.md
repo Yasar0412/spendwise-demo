@@ -17,6 +17,15 @@ Serve the repository root with any static HTTP server, then open the local URL. 
 
 The repository can be deployed to any static hosting provider. Do not configure production database credentials or connect it to the private Spendwise project.
 
+## Publish with GitHub Pages
+
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select branch **main** and folder **/(root)**, then click **Save**.
+4. After the Pages workflow completes, open the site URL shown in the Pages settings.
+
+The root `index.html` is already in place, so no build command or environment variables are needed.
+
 ## About
 
 Spendwise is a personal finance tracker interface with transactions, insights, budgets, loans and EMI tracking, net worth, and savings goals.
