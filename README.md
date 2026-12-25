@@ -1,31 +1,63 @@
-# Spendwise Demo
+# Spendwise — Public Demo
 
-A public, browser-only showcase of Spendwise. This demo uses fictional sample data and stores edits in the current browser only.
+A clean, responsive personal-finance dashboard for tracking everyday money. Try the interface with fictional sample data—no account or setup required.
 
-## Safety and privacy
+<p align="center">
+  <a href="https://yasar0412.github.io/spendwise-demo/"><strong>🚀 Open the Live Demo</strong></a>
+</p>
 
-- No login or backend API is used.
-- No production Neon database or credentials are required.
-- All data is local to the browser (localStorage) and can be reset with **Reset demo data**.
-- Do not enter real personal or financial information in this public demo.
+> **Demo mode:** This is a showcase only. It uses fictional sample data and saves changes in your browser. Please do not enter real personal or financial information.
+
+## Features
+
+- **Dashboard & insights** — review income, expenses, balances, and spending trends.
+- **Transactions** — add, edit, delete, search, and filter income and expenses.
+- **Budgets** — monitor category budgets and spending progress.
+- **Loan & EMI tracker** — review loan details and repayment progress.
+- **Net worth** — view a consolidated snapshot of assets and investments.
+- **Savings goals** — track progress toward savings targets.
+- **Responsive layout** — use the dashboard on desktop and mobile.
+- **Local demo data** — changes persist in the current browser and can be restored with **Reset demo data**.
+
+## Tech stack
+
+- HTML
+- CSS
+- Vanilla JavaScript
+- Browser `localStorage`
+- GitHub Pages for static hosting
+
+This demo is intentionally a static, browser-only version. It does not require a backend, database, login, API keys, environment variables, or a build step.
 
 ## Run locally
 
-Serve the repository root with any static HTTP server, then open the local URL. The app is a static website; no environment variables, build step, or server-side services are required.
+Clone the repository and serve its root directory with any static HTTP server:
 
-## Deploy
+```bash
+git clone https://github.com/Yasar0412/spendwise-demo.git
+cd spendwise-demo
+```
 
-The repository can be deployed to any static hosting provider. Do not configure production database credentials or connect it to the private Spendwise project.
+Then open the served local URL in your browser. You can also open `index.html` directly, although using a local static server is recommended.
 
-## Publish with GitHub Pages
+## Privacy & safety
 
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**, then click **Save**.
-4. After the Pages workflow completes, open the site URL shown in the Pages settings.
+- No login or backend API is used.
+- No production Spendwise database or credentials are included.
+- Demo changes are stored in the browser's `localStorage` only.
+- Use **Reset demo data** to restore the original fictional sample data.
+- Do not enter real personal or financial information.
 
-The root `index.html` is already in place, so no build command or environment variables are needed.
+## Deployment
 
-## About
+The public demo is hosted with GitHub Pages:
 
-Spendwise is a personal finance tracker interface with transactions, insights, budgets, loans and EMI tracking, net worth, and savings goals.
+**https://yasar0412.github.io/spendwise-demo/**
+
+The repository's root `index.html` is the entry point. No build command or server-side configuration is needed.
+
+## About the project
+
+Spendwise is a personal finance tracker concept designed to bring transactions, budgets, loans, investments, net worth, and savings goals into one place.
+
+This repository is a separate public showcase. The original production application and its backend are not part of this demo.
