@@ -595,3 +595,36 @@ body{background:var(--bg);color:var(--ink)}
     padding: 10px 12px !important;
   }
 }
+
+
+/* Mobile topbar: reserve enough width for the full action label. */
+@media screen and (max-width: 760px) {
+  .topbar .topactions {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+  .topbar .topactions > .monthpick {
+    display: block !important;
+    flex: 1 1 0 !important;
+    width: auto !important;
+    min-width: 0 !important;
+  }
+  .topbar .topactions > button.btn {
+    box-sizing: border-box !important;
+    display: inline-flex !important;
+    flex: 0 0 138px !important;
+    width: 138px !important;
+    min-width: 138px !important;
+    max-width: 138px !important;
+    padding: 10px 8px !important;
+    font-size: 13px !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+  }
+}
