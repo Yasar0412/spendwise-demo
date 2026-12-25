@@ -21,11 +21,24 @@ A clean, responsive personal-finance dashboard for tracking everyday money. Try 
 
 ## Tech stack
 
-- HTML
-- CSS
-- Vanilla JavaScript
+- HTML (`index.html`)
+- CSS (`styles.css`)
+- Vanilla JavaScript (`app.js`)
 - Browser `localStorage`
 - GitHub Pages for static hosting
+
+## Project structure
+
+```text
+spendwise-demo/
+├── index.html   # Page structure
+├── styles.css   # Layout, responsive styles, and visual design
+├── app.js       # Demo data, UI interactions, and browser storage
+├── README.md
+└── .nojekyll
+```
+
+The code is separated into focused files for easier reading and maintenance. The application remains a static vanilla JavaScript demo; it does not use React or Next.js.
 
 This demo is intentionally a static, browser-only version. It does not require a backend, database, login, API keys, environment variables, or a build step.
 
