@@ -11,7 +11,7 @@ A public, browser-only showcase of Spendwise. This demo uses fictional sample da
 
 ## Run locally
 
-Serve the repository root with any static HTTP server, then open the local URL. The app is a static PWA; no environment variables or build step are required.
+Serve the repository root with any static HTTP server, then open the local URL. The app is a static website; no environment variables, build step, or server-side services are required.
 
 ## Deploy
 
