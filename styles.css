@@ -654,3 +654,21 @@ body{background:var(--bg);color:var(--ink)}
   word-break: keep-all !important;
   overflow-wrap: normal !important;
 }
+
+
+/* Explicitly keep the Add transaction label on one line at every viewport. */
+header.topbar .topactions button[data-action="add-transaction"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 160px !important;
+  min-width: 160px !important;
+  max-width: 160px !important;
+  flex: 0 0 160px !important;
+  white-space: nowrap !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+}
+header.topbar .topactions button[data-action="add-transaction"] * {
+  white-space: nowrap !important;
+}
