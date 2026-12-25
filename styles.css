@@ -672,3 +672,45 @@ header.topbar .topactions button[data-action="add-transaction"] {
 header.topbar .topactions button[data-action="add-transaction"] * {
   white-space: nowrap !important;
 }
+
+
+/* Header action layout: give the action a full-width flex slot. */
+.topbar .topactions {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  gap: 10px !important;
+  width: 340px !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+}
+.topbar .topactions .monthpick {
+  flex: 0 0 168px !important;
+  width: 168px !important;
+  min-width: 0 !important;
+}
+.topbar .topactions .top-action-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 1 1 0 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  white-space: nowrap !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+}
+@media (max-width: 760px) {
+  .topbar .topactions {
+    width: 100% !important;
+  }
+  .topbar .topactions .monthpick {
+    flex: 1 1 0 !important;
+    width: 100% !important;
+  }
+  .topbar .topactions .top-action-btn {
+    flex: 0 0 138px !important;
+    width: 100% !important;
+  }
+}
