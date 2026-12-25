@@ -628,3 +628,29 @@ body{background:var(--bg);color:var(--ink)}
     word-break: normal !important;
   }
 }
+
+
+/* Desktop and tablet header: keep the month control and action from shrinking. */
+.topbar .topactions {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 10px !important;
+  min-width: max-content !important;
+}
+.topbar .topactions > .monthpick {
+  flex: 0 0 168px !important;
+  width: 168px !important;
+  min-width: 168px !important;
+}
+.topbar .topactions > button.btn {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: max-content !important;
+  max-width: none !important;
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+  overflow-wrap: normal !important;
+}
